@@ -5,30 +5,30 @@ gsc-tool includes a preprocessor(currently only for Infinity Ward games).
 It supports the following statements:
 
 ```
-#DEFINE
-#UNDEF
-#IF
-#ELSE
-#ELIF
-#IFDEF
-#IFNDEF
-#ENDIF
-#INLINE
+#define
+#undef
+#if
+#else
+#elif
+#ifdef
+#ifndef
+#endif
+#inline
 ```
 
-## #DEFINE
+## #define
 
-#Define supports plain names(#DEFINE DEBUG), objects(#DEFINE DEBUG true), and function macros.
+#Define supports plain names(#define DEBUG), objects(#define DEBUG true), and function macros.
 
-## #UNDEF
+## #undef
 
 Undefines a macro(#UNDEF DEBUG).
 
-## #IF, #ELSE, #ELIF, #IFDEF, #IFNDEF, #ENDIF
+## #if, #else, #elif, #ifdef, #ifndef, #enif
 
 Used to evaluate plain and/or object macros.
 
-#IF and #ELIF support the following operators:
+#if and #elif support the following operators:
 
 ```?:, &&, ||, |, ^, &, <<, >>, ==, !=, <=, >=, <, >, *, /, +, %, -, !, ~```
 
@@ -36,7 +36,7 @@ and the following types:
 
 ```true, false, ints, floats```
 
-## #INLINE
+## #inline
 
 Allows the preprocessor to import macros from a .gsh file(#inline maps\mp\gamelogic;).
 
