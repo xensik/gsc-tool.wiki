@@ -1,6 +1,6 @@
 ## Preprocessor Support
 
-gsc-tool includes a preprocessor(currently only for Infinity Ward games).
+gsc-tool includes a preprocessor for all supported games.
 
 It supports the following statements:
 
@@ -18,13 +18,14 @@ It supports the following statements:
 
 ## #define
 
-#Define supports plain names(#define DEBUG), objects(#define DEBUG true), and function macros.
+#Define supports plain names(#define DEBUG), objects(#define DEBUG true), and function macros.  
+#\# can be used to concatenate strings.
 
 ## #undef
 
 Undefines a macro(#UNDEF DEBUG).
 
-## #if, #else, #elif, #ifdef, #ifndef, #enif
+## #if, #else, #elif, #ifdef, #ifndef, #endif
 
 Used to evaluate plain and/or object macros.
 
@@ -34,7 +35,7 @@ Used to evaluate plain and/or object macros.
 
 and the following types:
 
-```true, false, ints, floats```
+```true, false, ints, floats, strings```
 
 ## #inline
 
