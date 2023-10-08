@@ -35,7 +35,7 @@ Used to evaluate plain and/or object macros.
 
 and the following types:
 
-```true, false, ints, floats, strings```
+```bool, int, float, string```
 
 ## #inline
 
